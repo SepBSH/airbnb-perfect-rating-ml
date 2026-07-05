@@ -1,0 +1,25 @@
+# Data (course competition data, not distributed)
+data/*.csv
+data/*.zip
+
+# Serialized artifacts
+*.pkl
+*.npz
+*.joblib
+*.model
+
+# Prediction outputs
+*_predictions.csv
+predictions/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
